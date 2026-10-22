@@ -12,21 +12,24 @@
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-python -m sphinx -n -W --keep-going -b html docs _build/html
+python build.py
 python -m http.server 8000 --bind 127.0.0.1 --directory _build/html
 ```
 
-浏览器打开 <http://localhost:8000>。编辑 `docs/*.md` 后重新构建并刷新。
+浏览器打开 <http://localhost:8000>；英文版位于 <http://localhost:8000/en/>。每页顶部可切换到对应语言页面。
+中文源文件位于 `docs/*.md`，英文源文件位于 `docs/en/*.md`，图片共用。编辑后运行 `python build.py` 同时构建两种语言。
 `docs/index.md` 中的 `toctree` 决定侧栏顺序；新增章节时将文件名加入目录。
-当前内容以固件 0.6.0 和主工程已有使用说明为依据，作为说明书初版，硬件安装图待另行补充。
+当前包含“小板”、“摇杆”、“排线”、“陀螺仪（选装）”、“外置ADC（选装）”、“OLED（选装）”和“固件升级与恢复”。说明书按产品实拍和编写指导逐步补充。
 
 依赖完整锁定在 `requirements.txt`。更新依赖时执行
 `uv pip compile requirements.in --python-version 3.12 -o requirements.txt`，然后重新检查构建与搜索。
 
-## 部署建议：Vercel
+## Vercel 部署
 
 沿用 ProShock 已有的 Vercel 账号，但使用独立项目 **proshock-manual**。
-建议域名为 `docs.proshock.pro`；这是计划地址，尚未创建项目或绑定 DNS。
+项目已于 2026-10-22 部署，默认地址为 <https://proshock-manual.vercel.app/>。
+自定义域名 `docs.proshock.pro` 已绑定项目；首次发布时仍需在阿里云 DNS 添加
+`A docs → 76.76.21.21`，记录生效后检查 HTTPS。英文版位于 `/en/`。
 主题与托管平台独立，Vercel 上也保留 Read the Docs 外观。
 
 先按上面的步骤构建，再仅上传 `_build/html` 目录：
@@ -35,7 +38,8 @@ python -m http.server 8000 --bind 127.0.0.1 --directory _build/html
 vercel deploy _build/html --project proshock-manual --scope hlwdztr-6808s-projects --yes
 ```
 
-第一次部署时创建独立项目；静态目录无需 Install Command 或 Build Command。
+项目已经创建；重建环境时可先用 `vercel project add proshock-manual --scope hlwdztr-6808s-projects` 创建项目。
+静态目录无需 Install Command 或 Build Command。
 检查返回的预览 URL：目录、章节跳转、搜索、移动端，以及 CSS/JS 是否正常。
 确认后，使用同一份构建发布生产：
 
@@ -52,7 +56,8 @@ Git push 本身不发布 Vercel；上述流程采用本地构建后发布静态�
 
 ## 可选：Read the Docs 托管
 
-仓库根目录已提供 `.readthedocs.yaml`，使用 Python 3.12 安装锁定依赖并构建 `docs/conf.py`。
+仓库根目录已提供 `.readthedocs.yaml`，使用 Python 3.12 构建中文，并在 post_build 中构建 `/en/` 英文版。
+两种语言分别使用中文和英文搜索索引、主题界面；部署时上传完整 `_build/html` 目录。
 
 1. 登录 Read the Docs 并连接 GitHub，导入 **HelloWorldZTR/proshock-manual**，而非固件主仓库。
 2. 选择默认分支 `main`、文档语言 Chinese，使用仓库中的配置文件。

@@ -1,0 +1,13 @@
+{% extends "!layout.html" %}
+{% block document %}
+<nav class="manual-languages" aria-label="Language">
+  {% if manual_language == 'en' %}
+    <a href="../{{ pagename }}.html" lang="zh-CN" hreflang="zh-CN">中文</a>
+    <span aria-current="true" lang="en">English</span>
+  {% else %}
+    <span aria-current="true" lang="zh-CN">中文</span>
+    <a href="en/{{ pagename }}.html" lang="en" hreflang="en">English</a>
+  {% endif %}
+</nav>
+{{ super() }}
+{% endblock %}
