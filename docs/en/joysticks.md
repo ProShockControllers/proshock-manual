@@ -33,21 +33,11 @@ Each resistor sits on an L-shaped set of three pads. A **horizontal** resistor c
 Red boxes mark changes from the PS4 factory layout. The + and − symbols indicate positive supply and ground, respectively.
 ```
 
-Read the **top pair from left to right** and the **right pair from top to bottom**. H means horizontal and V means vertical.
-
-| Joystick | Top | Right |
-| --- | --- | --- |
-| Carbon-film | H, V | H, V |
-| PS4 TMR | H, V | H, V |
-| PS5 TMR | **V, H** | H, V |
-| XBOX TMR | **V, H** | **V, H** |
-| Zhidong TMR | H, V | **V, H** |
-
-For **Zhidong (致动) TMR**, check the module pinout first. Use the Zhidong row only if the top pins match the PS4 polarity and the right pins match the XBOX polarity shown above.
+For **Zhidong (致动) TMR**, check the module pinout first. If the top pins match the PS4 polarity and the right pins match the XBOX polarity, follow the PS4 diagram for the top pair and the XBOX diagram for the right pair.
 
 ## Reposition the resistors
 
-1. Disconnect power. Check each resistor against the table and leave correctly oriented resistors in place.
+1. Disconnect power. Check each resistor against the placement diagram and leave correctly oriented resistors in place.
 2. Remove each 0 Ω resistor that needs to change direction. Clean the pads and check for leftover solder bridges.
 3. Rotate the resistor 90° and solder it across the other pair of pads in the same set. A small solder bridge across that pair can also serve as the link.
 4. Check that only two pads in each set of three are connected. Repeat the check on the other joystick.
