@@ -1,0 +1,146 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="565" viewBox="0 0 1500 565"><rect width="1500" height="565" fill="#f2f5fa" /><rect x="15" y="12" width="480" height="540" rx="18" fill="#ffffff" stroke="#d8e2ee" /><text x="255" y="73" text-anchor="middle" font-family="Arial,sans-serif" font-size="45" font-weight="bold" fill="#24354b">PS4</text><g transform="translate(-150 -292)"><circle cx="384.6" cy="432.6" r="26" fill="#fff" stroke="#c9ab6e" stroke-width="5" />
+<circle cx="384.6" cy="432.6" r="18" fill="#637582" stroke="#637582" stroke-width="2" />
+<circle cx="303.59999999999997" cy="432.6" r="26" fill="#fff" stroke="#c9ab6e" stroke-width="5" />
+<circle cx="303.59999999999997" cy="432.6" r="18" fill="#637582" stroke="#637582" stroke-width="2" />
+<circle cx="224.39999999999998" cy="432.6" r="26" fill="#fff" stroke="#c9ab6e" stroke-width="5" />
+<circle cx="224.39999999999998" cy="432.6" r="18" fill="#637582" stroke="#637582" stroke-width="2" />
+<circle cx="588.0" cy="636.0" r="26" fill="#fff" stroke="#c9ab6e" stroke-width="5" />
+<circle cx="588.0" cy="636.0" r="18" fill="#637582" stroke="#637582" stroke-width="2" />
+<circle cx="588.0" cy="717.0" r="26" fill="#fff" stroke="#c9ab6e" stroke-width="5" />
+<circle cx="588.0" cy="717.0" r="18" fill="#637582" stroke="#637582" stroke-width="2" />
+<circle cx="588.0" cy="801.6" r="26" fill="#fff" stroke="#c9ab6e" stroke-width="5" />
+<circle cx="588.0" cy="801.6" r="18" fill="#637582" stroke="#637582" stroke-width="2" />
+<polyline points="384.60,515.4 336.00,515.4" fill="none" stroke="#d9e5ee" stroke-width="8" />
+<polyline points="384.60,515.4 384.60,565.8" fill="none" stroke="#d9e5ee" stroke-width="8" />
+<rect x="369.6" y="500.4" width="30" height="30" rx="4" fill="#edc879" stroke="#bc9853" stroke-width="2" />
+<rect x="321.0" y="500.4" width="30" height="30" rx="4" fill="#edc879" stroke="#bc9853" stroke-width="2" />
+<rect x="369.6" y="550.8" width="30" height="30" rx="4" fill="#edc879" stroke="#bc9853" stroke-width="2" />
+<rect x="371.6" y="508.4" width="26" height="64.39999999999998" rx="5" fill="#25354a" stroke="#25354a" stroke-width="2" />
+<rect x="371.6" y="508.4" width="26" height="10" rx="2" fill="#c8d2df" stroke="#c8d2df" stroke-width="2" />
+<rect x="371.6" y="562.8" width="26" height="10" rx="2" fill="#c8d2df" stroke="#c8d2df" stroke-width="2" />
+<text transform="translate(384.6 540.5999999999999) rotate(-90)" text-anchor="middle" dominant-baseline="central" font-family="Arial Unicode MS,Microsoft YaHei,sans-serif" font-size="17" fill="#ffffff">000</text>
+<polyline points="224.40,515.4 273.00,515.4" fill="none" stroke="#d9e5ee" stroke-width="8" />
+<polyline points="224.40,515.4 224.40,565.8" fill="none" stroke="#d9e5ee" stroke-width="8" />
+<rect x="209.39999999999998" y="500.4" width="30" height="30" rx="4" fill="#edc879" stroke="#bc9853" stroke-width="2" />
+<rect x="258.0" y="500.4" width="30" height="30" rx="4" fill="#edc879" stroke="#bc9853" stroke-width="2" />
+<rect x="209.39999999999998" y="550.8" width="30" height="30" rx="4" fill="#edc879" stroke="#bc9853" stroke-width="2" />
+<rect x="217.39999999999998" y="502.4" width="62.60000000000002" height="26" rx="5" fill="#25354a" stroke="#25354a" stroke-width="2" />
+<rect x="270.0" y="502.4" width="10" height="26" rx="2" fill="#c8d2df" stroke="#c8d2df" stroke-width="2" />
+<rect x="217.39999999999998" y="502.4" width="10" height="26" rx="2" fill="#c8d2df" stroke="#c8d2df" stroke-width="2" />
+<text x="248.7" y="520.4" text-anchor="middle" font-family="Arial Unicode MS,Microsoft YaHei,sans-serif" font-size="17" fill="#ffffff">000</text>
+<polyline points="525.00,636.0 476.40,636.0" fill="none" stroke="#d9e5ee" stroke-width="8" />
+<polyline points="525.00,636.0 525.00,684.6" fill="none" stroke="#d9e5ee" stroke-width="8" />
+<rect x="510.0" y="621.0" width="30" height="30" rx="4" fill="#edc879" stroke="#bc9853" stroke-width="2" />
+<rect x="461.4" y="621.0" width="30" height="30" rx="4" fill="#edc879" stroke="#bc9853" stroke-width="2" />
+<rect x="510.0" y="669.6" width="30" height="30" rx="4" fill="#edc879" stroke="#bc9853" stroke-width="2" />
+<rect x="469.4" y="623.0" width="62.599999999999994" height="26" rx="5" fill="#25354a" stroke="#25354a" stroke-width="2" />
+<rect x="522.0" y="623.0" width="10" height="26" rx="2" fill="#c8d2df" stroke="#c8d2df" stroke-width="2" />
+<rect x="469.4" y="623.0" width="10" height="26" rx="2" fill="#c8d2df" stroke="#c8d2df" stroke-width="2" />
+<text x="500.7" y="641.0" text-anchor="middle" font-family="Arial Unicode MS,Microsoft YaHei,sans-serif" font-size="17" fill="#ffffff">000</text>
+<polyline points="525.00,801.6 476.40,801.6" fill="none" stroke="#d9e5ee" stroke-width="8" />
+<polyline points="525.00,801.6 525.00,753.0" fill="none" stroke="#d9e5ee" stroke-width="8" />
+<rect x="510.0" y="786.6" width="30" height="30" rx="4" fill="#edc879" stroke="#bc9853" stroke-width="2" />
+<rect x="461.4" y="786.6" width="30" height="30" rx="4" fill="#edc879" stroke="#bc9853" stroke-width="2" />
+<rect x="510.0" y="738.0" width="30" height="30" rx="4" fill="#edc879" stroke="#bc9853" stroke-width="2" />
+<rect x="512.0" y="746.0" width="26" height="62.60000000000002" rx="5" fill="#25354a" stroke="#25354a" stroke-width="2" />
+<rect x="512.0" y="746.0" width="26" height="10" rx="2" fill="#c8d2df" stroke="#c8d2df" stroke-width="2" />
+<rect x="512.0" y="798.6" width="26" height="10" rx="2" fill="#c8d2df" stroke="#c8d2df" stroke-width="2" />
+<text transform="translate(525.0 777.3) rotate(-90)" text-anchor="middle" dominant-baseline="central" font-family="Arial Unicode MS,Microsoft YaHei,sans-serif" font-size="17" fill="#ffffff">000</text>
+<text x="384.6" y="441.6" font-family="Arial, sans-serif" font-size="30" font-weight="bold" text-anchor="middle" fill="white">−</text><text x="224.39999999999998" y="441.6" font-family="Arial, sans-serif" font-size="30" font-weight="bold" text-anchor="middle" fill="white">+</text><text x="588.0" y="645.0" font-family="Arial, sans-serif" font-size="30" font-weight="bold" text-anchor="middle" fill="white">−</text><text x="588.0" y="810.6" font-family="Arial, sans-serif" font-size="30" font-weight="bold" text-anchor="middle" fill="white">+</text></g><rect x="510" y="12" width="480" height="540" rx="18" fill="#ffffff" stroke="#d8e2ee" /><text x="750" y="73" text-anchor="middle" font-family="Arial,sans-serif" font-size="45" font-weight="bold" fill="#24354b">PS5</text><g transform="translate(-345 -292)"><circle cx="1074.6" cy="432.6" r="26" fill="#fff" stroke="#c9ab6e" stroke-width="5" />
+<circle cx="1074.6" cy="432.6" r="18" fill="#637582" stroke="#637582" stroke-width="2" />
+<circle cx="993.5999999999999" cy="432.6" r="26" fill="#fff" stroke="#c9ab6e" stroke-width="5" />
+<circle cx="993.5999999999999" cy="432.6" r="18" fill="#637582" stroke="#637582" stroke-width="2" />
+<circle cx="914.4000000000001" cy="432.6" r="26" fill="#fff" stroke="#c9ab6e" stroke-width="5" />
+<circle cx="914.4000000000001" cy="432.6" r="18" fill="#637582" stroke="#637582" stroke-width="2" />
+<circle cx="1278.0" cy="636.0" r="26" fill="#fff" stroke="#c9ab6e" stroke-width="5" />
+<circle cx="1278.0" cy="636.0" r="18" fill="#637582" stroke="#637582" stroke-width="2" />
+<circle cx="1278.0" cy="717.0" r="26" fill="#fff" stroke="#c9ab6e" stroke-width="5" />
+<circle cx="1278.0" cy="717.0" r="18" fill="#637582" stroke="#637582" stroke-width="2" />
+<circle cx="1278.0" cy="801.6" r="26" fill="#fff" stroke="#c9ab6e" stroke-width="5" />
+<circle cx="1278.0" cy="801.6" r="18" fill="#637582" stroke="#637582" stroke-width="2" />
+<polyline points="1074.60,515.4 1026.00,515.4" fill="none" stroke="#d9e5ee" stroke-width="8" />
+<polyline points="1074.60,515.4 1074.60,565.8" fill="none" stroke="#d9e5ee" stroke-width="8" />
+<rect x="1059.6" y="500.4" width="30" height="30" rx="4" fill="#edc879" stroke="#bc9853" stroke-width="2" />
+<rect x="1011.0" y="500.4" width="30" height="30" rx="4" fill="#edc879" stroke="#bc9853" stroke-width="2" />
+<rect x="1059.6" y="550.8" width="30" height="30" rx="4" fill="#edc879" stroke="#bc9853" stroke-width="2" />
+<rect x="1019.0" y="502.4" width="62.59999999999991" height="26" rx="5" fill="#25354a" stroke="#25354a" stroke-width="2" />
+<rect x="1071.6" y="502.4" width="10" height="26" rx="2" fill="#c8d2df" stroke="#c8d2df" stroke-width="2" />
+<rect x="1019.0" y="502.4" width="10" height="26" rx="2" fill="#c8d2df" stroke="#c8d2df" stroke-width="2" />
+<text x="1050.3" y="520.4" text-anchor="middle" font-family="Arial Unicode MS,Microsoft YaHei,sans-serif" font-size="17" fill="#ffffff">000</text>
+<polyline points="914.40,515.4 963.00,515.4" fill="none" stroke="#d9e5ee" stroke-width="8" />
+<polyline points="914.40,515.4 914.40,565.8" fill="none" stroke="#d9e5ee" stroke-width="8" />
+<rect x="899.4000000000001" y="500.4" width="30" height="30" rx="4" fill="#edc879" stroke="#bc9853" stroke-width="2" />
+<rect x="948.0" y="500.4" width="30" height="30" rx="4" fill="#edc879" stroke="#bc9853" stroke-width="2" />
+<rect x="899.4000000000001" y="550.8" width="30" height="30" rx="4" fill="#edc879" stroke="#bc9853" stroke-width="2" />
+<rect x="901.4000000000001" y="508.4" width="26" height="64.39999999999998" rx="5" fill="#25354a" stroke="#25354a" stroke-width="2" />
+<rect x="901.4000000000001" y="508.4" width="26" height="10" rx="2" fill="#c8d2df" stroke="#c8d2df" stroke-width="2" />
+<rect x="901.4000000000001" y="562.8" width="26" height="10" rx="2" fill="#c8d2df" stroke="#c8d2df" stroke-width="2" />
+<text transform="translate(914.4000000000001 540.5999999999999) rotate(-90)" text-anchor="middle" dominant-baseline="central" font-family="Arial Unicode MS,Microsoft YaHei,sans-serif" font-size="17" fill="#ffffff">000</text>
+<polyline points="1215.00,636.0 1166.40,636.0" fill="none" stroke="#d9e5ee" stroke-width="8" />
+<polyline points="1215.00,636.0 1215.00,684.6" fill="none" stroke="#d9e5ee" stroke-width="8" />
+<rect x="1200.0" y="621.0" width="30" height="30" rx="4" fill="#edc879" stroke="#bc9853" stroke-width="2" />
+<rect x="1151.4" y="621.0" width="30" height="30" rx="4" fill="#edc879" stroke="#bc9853" stroke-width="2" />
+<rect x="1200.0" y="669.6" width="30" height="30" rx="4" fill="#edc879" stroke="#bc9853" stroke-width="2" />
+<rect x="1159.4" y="623.0" width="62.60000000000002" height="26" rx="5" fill="#25354a" stroke="#25354a" stroke-width="2" />
+<rect x="1212.0" y="623.0" width="10" height="26" rx="2" fill="#c8d2df" stroke="#c8d2df" stroke-width="2" />
+<rect x="1159.4" y="623.0" width="10" height="26" rx="2" fill="#c8d2df" stroke="#c8d2df" stroke-width="2" />
+<text x="1190.7" y="641.0" text-anchor="middle" font-family="Arial Unicode MS,Microsoft YaHei,sans-serif" font-size="17" fill="#ffffff">000</text>
+<polyline points="1215.00,801.6 1166.40,801.6" fill="none" stroke="#d9e5ee" stroke-width="8" />
+<polyline points="1215.00,801.6 1215.00,753.0" fill="none" stroke="#d9e5ee" stroke-width="8" />
+<rect x="1200.0" y="786.6" width="30" height="30" rx="4" fill="#edc879" stroke="#bc9853" stroke-width="2" />
+<rect x="1151.4" y="786.6" width="30" height="30" rx="4" fill="#edc879" stroke="#bc9853" stroke-width="2" />
+<rect x="1200.0" y="738.0" width="30" height="30" rx="4" fill="#edc879" stroke="#bc9853" stroke-width="2" />
+<rect x="1202.0" y="746.0" width="26" height="62.60000000000002" rx="5" fill="#25354a" stroke="#25354a" stroke-width="2" />
+<rect x="1202.0" y="746.0" width="26" height="10" rx="2" fill="#c8d2df" stroke="#c8d2df" stroke-width="2" />
+<rect x="1202.0" y="798.6" width="26" height="10" rx="2" fill="#c8d2df" stroke="#c8d2df" stroke-width="2" />
+<text transform="translate(1215.0 777.3) rotate(-90)" text-anchor="middle" dominant-baseline="central" font-family="Arial Unicode MS,Microsoft YaHei,sans-serif" font-size="17" fill="#ffffff">000</text>
+<text x="1074.6" y="441.6" font-family="Arial, sans-serif" font-size="30" font-weight="bold" text-anchor="middle" fill="white">+</text><text x="914.4000000000001" y="441.6" font-family="Arial, sans-serif" font-size="30" font-weight="bold" text-anchor="middle" fill="white">−</text><text x="1278.0" y="645.0" font-family="Arial, sans-serif" font-size="30" font-weight="bold" text-anchor="middle" fill="white">−</text><text x="1278.0" y="810.6" font-family="Arial, sans-serif" font-size="30" font-weight="bold" text-anchor="middle" fill="white">+</text><rect x="1005.0" y="494.4" width="90.59999999999991" height="92.39999999999998" rx="8" stroke="#dc303b" stroke-width="3" fill="none" /><rect x="893.4" y="494.4" width="90.60000000000002" height="92.39999999999998" rx="8" stroke="#dc303b" stroke-width="3" fill="none" /></g><rect x="1005" y="12" width="480" height="540" rx="18" fill="#ffffff" stroke="#d8e2ee" /><text x="1245" y="73" text-anchor="middle" font-family="Arial,sans-serif" font-size="45" font-weight="bold" fill="#24354b">XBOX</text><g transform="translate(-540 -292)"><circle cx="1764.6" cy="432.6" r="26" fill="#fff" stroke="#c9ab6e" stroke-width="5" />
+<circle cx="1764.6" cy="432.6" r="18" fill="#637582" stroke="#637582" stroke-width="2" />
+<circle cx="1683.6" cy="432.6" r="26" fill="#fff" stroke="#c9ab6e" stroke-width="5" />
+<circle cx="1683.6" cy="432.6" r="18" fill="#637582" stroke="#637582" stroke-width="2" />
+<circle cx="1604.4" cy="432.6" r="26" fill="#fff" stroke="#c9ab6e" stroke-width="5" />
+<circle cx="1604.4" cy="432.6" r="18" fill="#637582" stroke="#637582" stroke-width="2" />
+<circle cx="1968.0" cy="636.0" r="26" fill="#fff" stroke="#c9ab6e" stroke-width="5" />
+<circle cx="1968.0" cy="636.0" r="18" fill="#637582" stroke="#637582" stroke-width="2" />
+<circle cx="1968.0" cy="717.0" r="26" fill="#fff" stroke="#c9ab6e" stroke-width="5" />
+<circle cx="1968.0" cy="717.0" r="18" fill="#637582" stroke="#637582" stroke-width="2" />
+<circle cx="1968.0" cy="801.6" r="26" fill="#fff" stroke="#c9ab6e" stroke-width="5" />
+<circle cx="1968.0" cy="801.6" r="18" fill="#637582" stroke="#637582" stroke-width="2" />
+<polyline points="1764.60,515.4 1716.00,515.4" fill="none" stroke="#d9e5ee" stroke-width="8" />
+<polyline points="1764.60,515.4 1764.60,565.8" fill="none" stroke="#d9e5ee" stroke-width="8" />
+<rect x="1749.6" y="500.4" width="30" height="30" rx="4" fill="#edc879" stroke="#bc9853" stroke-width="2" />
+<rect x="1701.0" y="500.4" width="30" height="30" rx="4" fill="#edc879" stroke="#bc9853" stroke-width="2" />
+<rect x="1749.6" y="550.8" width="30" height="30" rx="4" fill="#edc879" stroke="#bc9853" stroke-width="2" />
+<rect x="1709.0" y="502.4" width="62.59999999999991" height="26" rx="5" fill="#25354a" stroke="#25354a" stroke-width="2" />
+<rect x="1761.6" y="502.4" width="10" height="26" rx="2" fill="#c8d2df" stroke="#c8d2df" stroke-width="2" />
+<rect x="1709.0" y="502.4" width="10" height="26" rx="2" fill="#c8d2df" stroke="#c8d2df" stroke-width="2" />
+<text x="1740.3" y="520.4" text-anchor="middle" font-family="Arial Unicode MS,Microsoft YaHei,sans-serif" font-size="17" fill="#ffffff">000</text>
+<polyline points="1604.40,515.4 1653.00,515.4" fill="none" stroke="#d9e5ee" stroke-width="8" />
+<polyline points="1604.40,515.4 1604.40,565.8" fill="none" stroke="#d9e5ee" stroke-width="8" />
+<rect x="1589.4" y="500.4" width="30" height="30" rx="4" fill="#edc879" stroke="#bc9853" stroke-width="2" />
+<rect x="1638.0" y="500.4" width="30" height="30" rx="4" fill="#edc879" stroke="#bc9853" stroke-width="2" />
+<rect x="1589.4" y="550.8" width="30" height="30" rx="4" fill="#edc879" stroke="#bc9853" stroke-width="2" />
+<rect x="1591.4" y="508.4" width="26" height="64.39999999999998" rx="5" fill="#25354a" stroke="#25354a" stroke-width="2" />
+<rect x="1591.4" y="508.4" width="26" height="10" rx="2" fill="#c8d2df" stroke="#c8d2df" stroke-width="2" />
+<rect x="1591.4" y="562.8" width="26" height="10" rx="2" fill="#c8d2df" stroke="#c8d2df" stroke-width="2" />
+<text transform="translate(1604.4 540.5999999999999) rotate(-90)" text-anchor="middle" dominant-baseline="central" font-family="Arial Unicode MS,Microsoft YaHei,sans-serif" font-size="17" fill="#ffffff">000</text>
+<polyline points="1905.00,636.0 1856.40,636.0" fill="none" stroke="#d9e5ee" stroke-width="8" />
+<polyline points="1905.00,636.0 1905.00,684.6" fill="none" stroke="#d9e5ee" stroke-width="8" />
+<rect x="1890.0" y="621.0" width="30" height="30" rx="4" fill="#edc879" stroke="#bc9853" stroke-width="2" />
+<rect x="1841.4" y="621.0" width="30" height="30" rx="4" fill="#edc879" stroke="#bc9853" stroke-width="2" />
+<rect x="1890.0" y="669.6" width="30" height="30" rx="4" fill="#edc879" stroke="#bc9853" stroke-width="2" />
+<rect x="1892.0" y="629.0" width="26" height="62.60000000000002" rx="5" fill="#25354a" stroke="#25354a" stroke-width="2" />
+<rect x="1892.0" y="629.0" width="26" height="10" rx="2" fill="#c8d2df" stroke="#c8d2df" stroke-width="2" />
+<rect x="1892.0" y="681.6" width="26" height="10" rx="2" fill="#c8d2df" stroke="#c8d2df" stroke-width="2" />
+<text transform="translate(1905.0 660.3) rotate(-90)" text-anchor="middle" dominant-baseline="central" font-family="Arial Unicode MS,Microsoft YaHei,sans-serif" font-size="17" fill="#ffffff">000</text>
+<polyline points="1905.00,801.6 1856.40,801.6" fill="none" stroke="#d9e5ee" stroke-width="8" />
+<polyline points="1905.00,801.6 1905.00,753.0" fill="none" stroke="#d9e5ee" stroke-width="8" />
+<rect x="1890.0" y="786.6" width="30" height="30" rx="4" fill="#edc879" stroke="#bc9853" stroke-width="2" />
+<rect x="1841.4" y="786.6" width="30" height="30" rx="4" fill="#edc879" stroke="#bc9853" stroke-width="2" />
+<rect x="1890.0" y="738.0" width="30" height="30" rx="4" fill="#edc879" stroke="#bc9853" stroke-width="2" />
+<rect x="1849.4" y="788.6" width="62.59999999999991" height="26" rx="5" fill="#25354a" stroke="#25354a" stroke-width="2" />
+<rect x="1902.0" y="788.6" width="10" height="26" rx="2" fill="#c8d2df" stroke="#c8d2df" stroke-width="2" />
+<rect x="1849.4" y="788.6" width="10" height="26" rx="2" fill="#c8d2df" stroke="#c8d2df" stroke-width="2" />
+<text x="1880.7" y="806.6" text-anchor="middle" font-family="Arial Unicode MS,Microsoft YaHei,sans-serif" font-size="17" fill="#ffffff">000</text>
+<text x="1764.6" y="441.6" font-family="Arial, sans-serif" font-size="30" font-weight="bold" text-anchor="middle" fill="white">+</text><text x="1604.4" y="441.6" font-family="Arial, sans-serif" font-size="30" font-weight="bold" text-anchor="middle" fill="white">−</text><text x="1968.0" y="645.0" font-family="Arial, sans-serif" font-size="30" font-weight="bold" text-anchor="middle" fill="white">+</text><text x="1968.0" y="810.6" font-family="Arial, sans-serif" font-size="30" font-weight="bold" text-anchor="middle" fill="white">−</text><rect x="1695.0" y="494.4" width="90.59999999999991" height="92.39999999999998" rx="8" stroke="#dc303b" stroke-width="3" fill="none" /><rect x="1583.4" y="494.4" width="90.59999999999991" height="92.39999999999998" rx="8" stroke="#dc303b" stroke-width="3" fill="none" /><rect x="1835.4" y="615.0" width="90.59999999999991" height="90.60000000000002" rx="8" stroke="#dc303b" stroke-width="3" fill="none" /><rect x="1835.4" y="732.0" width="90.59999999999991" height="90.60000000000002" rx="8" stroke="#dc303b" stroke-width="3" fill="none" /></g></svg>
