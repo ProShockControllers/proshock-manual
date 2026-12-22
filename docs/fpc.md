@@ -1,78 +1,67 @@
 # 排线
 
-本主板兼容**原装排线**与 **HML（花明楼）FPC**，并支持**线性扳机**。根据所用排线，选择以下三种安装方式。
+点击图片可查看原图。
 
-| 安装选项 | 连接方式 |
-| --- | --- |
-| **原装排线** | 直接安装 |
-| **直插花明楼** | HML FPC 使用主板后面的 **16pin 插座**直插，并完成焊盘连接和配置中心设置 |
-| **其他排线** | 使用**触点转插口的转接口**连接 |
+````{container} fpc-option
+**1. 原装排线**
 
-## 选项一：原装排线
+直接安装即可，支持线性扳机。
 
-使用原装排线时，直接安装即可。
-
-```{figure} images/fpc/original-fpc.jpg
-:alt: 原装排线外观，展示左右按键触点和中间的连接触点。
-:align: center
-:width: 680px
-
-原装排线外观示意，直接安装即可。
+```{image} images/fpc/original-fpc.jpg
+:alt: 原装排线，左右两侧为按键触点，中间为主板连接触点。
+:width: 200px
 ```
+````
 
-## 选项二：直插花明楼
+````{container} fpc-option
+**2. [ProShock 开源排线](https://oshwhub.com/helloworldztr/project_vedmiblb)**
 
-**目前直插效果最好的仍是 HML（花明楼）FPC。** 采用这种方式时，需要完成下方的焊盘连接，并在插好排线后设置排线模式和扳机方向。
+L2、R2 使用电阻分压或微动开关时，焊接两颗 10 kΩ（0603）电阻。使用 TMR 扳机时，这两颗电阻留空。
 
-### 排线纵览
+装好按键和扳机后，将排线插入主板背面的 **FPC2**，保留默认设置即可。
 
-下图为 HML FPC 的整体外观。HML FPC 可以使用主板后面的 **16pin 插座直接插入**。
-
-```{figure} images/fpc/hml-overview.jpg
-:alt: HML（花明楼）DS4 FPC AIO 排线整体外观，展示左右按键、扳机区域和中间的排线连接端。
-:align: center
-
-HML（花明楼）FPC 纵览。
+```{image} images/fpc/proshock-fpc.webp
+:alt: 白色 ProShock 开源排线，中间印有 ProShock DS4 FPC。
+:width: 200px
 ```
+````
 
-### 必须连接的焊盘
+````{container} fpc-hml
+**3. 花明楼（HML）排线**
 
-```{important}
-**使用 HML FPC 时，必须将下图红框内、电阻左边的独立焊盘，与电阻靠近该焊盘的一端连接起来。**
-```
-
-以这张近照的方向为准，在断电状态下用焊锡桥接**左侧独立焊盘与电阻左端**，保留电阻本体。
+1. 断电后，对照下方焊盘近照，**用焊锡连接红框内的独立焊盘和 10K 电阻的左端**。保留电阻。
+2. 将排线插入主板背面的 **16 针 FPC2 插座**。
+3. 连接[配置中心](https://dash.proshock.pro/)，进入「配置 → 系统」。在「设备设置」中将排线模式设为 **HML**，在「硬件方向」中开启 **L2 和 R2 反转**。点击「应用」，再点击「保存」，等待保存完成。
 
 ```{figure} images/fpc/hml-resistor-bridge.jpg
-:alt: HML FPC 局部近照，红框内有标注 10K 的电阻及其左侧独立焊盘；需要连接左侧焊盘和电阻左端。
-:align: center
+:alt: 红框内的独立焊盘在 10K 电阻左侧，需连接到电阻左端。
+:width: 200px
 
-HML FPC 需要补焊的连接位置：电阻左侧独立焊盘 → 电阻左端。
+补焊位置
 ```
 
-### 插好后的配置中心设置
+```{figure} images/fpc/hml-overview.jpg
+:alt: 花明楼 DS4 FPC AIO 排线，连接端位于下方中央。
+:width: 200px
 
-插好 HML FPC 后，连接[配置中心](https://dash.proshock.pro/)，进入“配置 → 系统”，按下图红框设置：
-
-1. 在“设备设置”中，将**排线模式设为 HML**。
-2. 在“硬件方向”中，将 **L2、R2 的“反转”都开启**。
-3. 点击“应用”，再点击“保存”，等待保存完成。
+排线外观
+```
 
 ```{figure} images/fpc/hml-settings.png
-:alt: 配置中心设置截图，上方红框标出排线模式 HML，下方红框标出已开启的 L2、R2 反转开关。
-:align: center
+:alt: 配置中心的排线模式设为 HML，L2 和 R2 的反转均已开启。
+:width: 200px
 
-HML 直插设置：排线模式 = HML；L2、R2 反转均开启。
+配置中心设置
 ```
+````
 
-## 选项三：其他排线
+````{container} fpc-option
+**4. 其他排线**
 
-其他排线可以通过**触点转插口的转接口**连接到主板。
+可使用转接板，将主板触点转为排线插座。
 
-```{figure} images/fpc/contact-adapter.jpg
-:alt: 触点转插口的转接口实拍，转接件连接在触点位置，上方引出标有 DS4 HML 的排线端。
-:align: center
-:width: 680px
-
-触点转插口的转接口示例。
+```{image} images/fpc/contact-adapter.jpg
+:alt: 转接板安装在主板触点处，上方接出排线。
+:width: 200px
 ```
+````
