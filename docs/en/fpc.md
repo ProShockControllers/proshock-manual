@@ -16,7 +16,7 @@ Install the cable directly. It supports analog triggers.
 ````{container} fpc-option
 **2. [ProShock open-source flex cable](https://oshwhub.com/helloworldztr/project_vedmiblb)**
 
-Order **revision 2**. The edge contacts on revision 1 face the wrong way. For voltage-divider or microswitch triggers, fit two 10 kΩ resistors (0603) for L2 and R2. Leave both resistors off for TMR triggers.
+For voltage-divider or microswitch triggers, fit two 10 kΩ resistors (0603) for L2 and R2. Leave both resistors off for TMR triggers.
 
 After fitting the buttons and triggers, plug the cable into **FPC2** on the back of the mainboard. Keep the default settings.
 
