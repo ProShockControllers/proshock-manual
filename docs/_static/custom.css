@@ -31,3 +31,30 @@ body, .rst-content, .wy-menu-vertical {
   pointer-events: none;
 }
 .installation-figure figcaption { margin-top: 10px; color: #555; font-size: 14px; line-height: 1.7; }
+
+/* Flex cable photos link to the full-resolution originals. */
+.rst-content .fpc-option, .rst-content .fpc-hml {
+  display: grid;
+  grid-template-columns: 1fr min(28%, 200px);
+  column-gap: 24px;
+  border-top: 1px solid #e1e4e5;
+  padding: 18px 0;
+}
+.fpc-option > p, .fpc-hml > p { margin-bottom: 6px; }
+.fpc-option > a.image-reference {
+  grid-area: 1 / 2 / span 3;
+  place-self: center;
+}
+.fpc-option img, .fpc-hml img { max-height: 140px; object-fit: contain; }
+.rst-content .fpc-hml { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.fpc-hml > p, .fpc-hml > ol { grid-column: 1 / -1; }
+.rst-content .fpc-hml > ol { margin-bottom: 8px; }
+.rst-content .fpc-hml figure { margin: 0; text-align: center; }
+.fpc-hml figure img { aspect-ratio: 4 / 3; }
+.rst-content .fpc-hml figcaption p { margin-bottom: 0; font-size: 14px; }
+.fpc-hml .caption-text { font-style: normal; }
+@media (max-width: 600px) {
+  .rst-content .fpc-option { grid-template-columns: 1fr; }
+  .fpc-option > a.image-reference { grid-area: auto; margin-top: 8px; }
+  .rst-content .fpc-hml figcaption p { font-size: 12px; }
+}
