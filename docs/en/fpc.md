@@ -27,7 +27,7 @@ After fitting the buttons and triggers, plug the cable into **FPC2** on the back
 ````
 
 ````{container} fpc-hml
-**Huaminglou (HML) flex cables** require a solder bridge and two changes in the configuration portal.
+**3. Huaminglou (HML) flex cable**
 
 1. Disconnect power. In the close-up below, **bridge the separate pad to the left terminal of the 10K resistor** inside the red box. Leave the resistor in place.
 2. Plug the cable into the **16-pin FPC2 connector** on the back of the mainboard.
@@ -56,7 +56,7 @@ Portal settings
 ````
 
 ````{container} fpc-option
-**Other flex cables**
+**4. Other flex cables**
 
 Use a contact-to-connector adapter to connect the cable to the mainboard.
 

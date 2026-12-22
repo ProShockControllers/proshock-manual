@@ -49,6 +49,7 @@ body, .rst-content, .wy-menu-vertical {
 .rst-content .fpc-hml { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
 .fpc-hml > p, .fpc-hml > ol { grid-column: 1 / -1; }
 .rst-content .fpc-hml > ol { margin-bottom: 8px; }
+.rst-content .fpc-hml > ol.arabic > li { list-style-type: lower-alpha; }
 .rst-content .fpc-hml figure { margin: 0; text-align: center; }
 .fpc-hml figure img { aspect-ratio: 4 / 3; }
 .rst-content .fpc-hml figcaption p { margin-bottom: 0; font-size: 14px; }
