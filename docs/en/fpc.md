@@ -1,6 +1,6 @@
 # Flex Cables
 
-Use the original flex cable if you have one. For a DIY build, we recommend the ProShock open-source cable. Select any image to view it at full size.
+Select any image to view it at full size.
 
 ````{container} fpc-option
 **1. Original flex cable**
